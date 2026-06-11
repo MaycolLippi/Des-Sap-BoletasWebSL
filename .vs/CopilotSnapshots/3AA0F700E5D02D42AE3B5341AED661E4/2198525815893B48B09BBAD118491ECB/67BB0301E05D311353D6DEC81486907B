@@ -1,0 +1,20 @@
+﻿using Lippi.BoletasWeb.Infraestructure.Contract;
+using Microsoft.Extensions.Configuration;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Lippi.BoletasWeb.Infraestructure.Implement
+{
+    public class SapRequests : ISapRequest
+    {
+        private readonly string _Baseurl;
+        public SapRequests(IConfiguration configuration) 
+        {
+            _Baseurl = configuration["SapIntegrator:Invoice"];
+        }
+
+    }
+}

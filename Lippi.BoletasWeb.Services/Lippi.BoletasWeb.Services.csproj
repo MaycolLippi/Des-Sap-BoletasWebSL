@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lippi.BoletasWeb.CrossCutting\Lippi.BoletasWeb.CrossCutting.csproj" />
+    <ProjectReference Include="..\Lippi.BoletasWeb.Infraestructure\Lippi.BoletasWeb.Infraestructure.csproj" />
+    <ProjectReference Include="..\Lippi.BoletasWeb.Models\Lippi.BoletasWeb.Models.csproj" />
+  </ItemGroup>
+
+</Project>

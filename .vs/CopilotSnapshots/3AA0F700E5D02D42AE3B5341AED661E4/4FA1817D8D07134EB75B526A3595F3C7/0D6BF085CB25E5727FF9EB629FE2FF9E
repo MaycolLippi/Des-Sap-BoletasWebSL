@@ -1,0 +1,16 @@
+﻿using Lippi.BoletasWeb;
+using Lippi.BoletasWeb.Infraestructure.Contract;
+using Lippi.BoletasWeb.Infraestructure.Implement;
+using Lippi.BoletasWeb.Services.Contract;
+using Lippi.BoletasWeb.Services.Implement;
+
+var builder = Host.CreateApplicationBuilder(args);
+
+builder.Services.AddSingleton<IDapperContext, DapperContext>();
+builder.Services.AddSingleton<IBoletaRequests, BoletaRequests>();
+builder.Services.AddSingleton<IBoletaServices, BoletaServices>();
+
+builder.Services.AddHostedService<Worker>();
+
+var host = builder.Build();
+host.Run();

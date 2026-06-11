@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lippi.BoletasWeb.CrossCutting/1.0.0": {
+        "runtime": {
+          "Lippi.BoletasWeb.CrossCutting.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lippi.BoletasWeb.CrossCutting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

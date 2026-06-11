@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Lippi.BoletasWeb.CrossCutting/Lippi.BoletasWeb.CrossCutting.csproj" Id="09655f50-828f-4b78-8525-a571c2663b55" />
+  <Project Path="Lippi.BoletasWeb.Infraestructure/Lippi.BoletasWeb.Infraestructure.csproj" />
+  <Project Path="Lippi.BoletasWeb.Models/Lippi.BoletasWeb.Models.csproj" />
+  <Project Path="Lippi.BoletasWeb.Services/Lippi.BoletasWeb.Services.csproj" />
+  <Project Path="Lippi.BoletasWeb/Lippi.BoletasWeb.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.csproj.AssemblyReference.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.AssemblyInfoInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.AssemblyInfo.cs
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.csproj.CoreCompileInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.deps.json
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.Models.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.Models.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.Bo.7C861FA2.Up2Date
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\refint\Lippi.BoletasWeb.Infraestructure.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\Lippi.BoletasWeb.Infraestructure.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\obj\Debug\net8.0\ref\Lippi.BoletasWeb.Infraestructure.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Infraestructure\bin\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.pdb

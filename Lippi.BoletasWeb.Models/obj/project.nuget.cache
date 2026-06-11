@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Irzw6PUHbME=",
+  "success": true,
+  "projectFilePath": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\msanchez\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

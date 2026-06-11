@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ServiciosSap\\Lippi.BoletasWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.models\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|solutionrelative:lippi.boletasweb.models\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\implement\\boletarequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\implement\\boletarequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.services\\implement\\boletaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|solutionrelative:lippi.boletasweb.services\\implement\\boletaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|solutionrelative:lippi.boletasweb\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\contract\\iboletarequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\contract\\iboletarequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|solutionrelative:lippi.boletasweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.services\\contract\\iboletaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|solutionrelative:lippi.boletasweb.services\\contract\\iboletaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\implement\\saprequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\implement\\saprequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\msanchez\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|solutionrelative:lippi.boletasweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\contract\\isaprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\contract\\isaprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.models\\invoicesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|solutionrelative:lippi.boletasweb.models\\invoicesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\implement\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\implement\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|solutionrelative:lippi.boletasweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.models\\initialvalues.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BA0443-AF05-2D4C-B256-66B9AB941214}|Lippi.BoletasWeb.Models\\Lippi.BoletasWeb.Models.csproj|solutionrelative:lippi.boletasweb.models\\initialvalues.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\contract\\idappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\contract\\idappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09655F50-828F-4B78-8525-A571C2663B55}|Lippi.BoletasWeb.CrossCutting\\Lippi.BoletasWeb.CrossCutting.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.crosscutting\\parameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09655F50-828F-4B78-8525-A571C2663B55}|Lippi.BoletasWeb.CrossCutting\\Lippi.BoletasWeb.CrossCutting.csproj|solutionrelative:lippi.boletasweb.crosscutting\\parameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.services\\lippi.boletasweb.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AEA8FA44-C19A-879F-2C7C-F9D9F2EC4736}|Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj|solutionrelative:lippi.boletasweb.services\\lippi.boletasweb.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb\\lippi.boletasweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07A9B850-E11A-3750-A48E-2F1ABDD5FCE4}|Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj|solutionrelative:lippi.boletasweb\\lippi.boletasweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|c:\\serviciossap\\lippi.boletasweb\\lippi.boletasweb.infraestructure\\lippi.boletasweb.infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7C5F148-D632-FB8D-5107-0FE9C481C32F}|Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj|solutionrelative:lippi.boletasweb.infraestructure\\lippi.boletasweb.infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BoletaRequests.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\BoletaRequests.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Implement\\BoletaRequests.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\BoletaRequests.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Implement\\BoletaRequests.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T14:17:10.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md [Versi\u00F3n preliminar]",
+              "DocumentMoniker": "C:\\Users\\msanchez\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md",
+              "RelativeDocumentMoniker": "..\\..\\Users\\msanchez\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md",
+              "ToolTip": "C:\\Users\\msanchez\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md [Versi\u00F3n preliminar]",
+              "RelativeToolTip": "..\\..\\Users\\msanchez\\AppData\\Local\\Temp\\VisualStudio\\copilot-vs\\plan-00f7a03a-d0e5-422d-ae3b-5341aed661e4.md [Versi\u00F3n preliminar]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-09T13:45:05.139Z",
+              "EditorCaption": " [Versi\u00F3n preliminar]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SapRequests.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\SapRequests.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Implement\\SapRequests.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\SapRequests.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Implement\\SapRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T13:33:37.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ISapRequest.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\ISapRequest.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Contract\\ISapRequest.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\ISapRequest.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Contract\\ISapRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T13:33:16.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Worker.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb\\Worker.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Worker.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T20:50:58.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Program.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb\\Program.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Program.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T20:50:51.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvoicesDTO.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\InvoicesDTO.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Models\\InvoicesDTO.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\InvoicesDTO.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Models\\InvoicesDTO.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T19:18:05.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Parameters.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.CrossCutting\\Parameters.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.CrossCutting\\Parameters.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.CrossCutting\\Parameters.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.CrossCutting\\Parameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:55:48.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb\\appsettings.Development.json",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\appsettings.Development.json",
+              "RelativeToolTip": "Lippi.BoletasWeb\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-08T16:21:10.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InitialValues.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\InitialValues.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Models\\InitialValues.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\InitialValues.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Models\\InitialValues.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:39:10.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb\\appsettings.json",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\appsettings.json",
+              "RelativeToolTip": "Lippi.BoletasWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-08T15:29:01.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Invoices.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\Invoices.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Models\\Invoices.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Models\\Invoices.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Models\\Invoices.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:15:06.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBoletaRequests.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\IBoletaRequests.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Contract\\IBoletaRequests.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\IBoletaRequests.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Contract\\IBoletaRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:13:38.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BoletaServices.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Implement\\BoletaServices.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Services\\Implement\\BoletaServices.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Implement\\BoletaServices.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Services\\Implement\\BoletaServices.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAMwNkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:11:42.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBoletaServices.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Contract\\IBoletaServices.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Services\\Contract\\IBoletaServices.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Contract\\IBoletaServices.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Services\\Contract\\IBoletaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:11:33.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\DapperContext.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Implement\\DapperContext.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Implement\\DapperContext.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Implement\\DapperContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:07:38.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IDapperContext.cs",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\IDapperContext.cs",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Contract\\IDapperContext.cs",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Contract\\IDapperContext.cs",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Contract\\IDapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:07:27.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Lippi.BoletasWeb.csproj",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj",
+              "RelativeToolTip": "Lippi.BoletasWeb\\Lippi.BoletasWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T14:06:35.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Lippi.BoletasWeb.Services.csproj",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj",
+              "RelativeToolTip": "Lippi.BoletasWeb.Services\\Lippi.BoletasWeb.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T14:02:09.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Lippi.BoletasWeb.Infraestructure.csproj",
+              "DocumentMoniker": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj",
+              "RelativeDocumentMoniker": "Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj",
+              "ToolTip": "C:\\ServiciosSap\\Lippi.BoletasWeb\\Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj",
+              "RelativeToolTip": "Lippi.BoletasWeb.Infraestructure\\Lippi.BoletasWeb.Infraestructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T14:01:55.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+﻿using Dapper;
+using Lippi.BoletasWeb.Infraestructure.Contract;
+using Lippi.BoletasWeb.Models;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Lippi.BoletasWeb.Infraestructure.Implement
+{
+    public class BoletaRequests : IBoletaRequests
+    {
+        private IDapperContext _dp;
+        public BoletaRequests(IDapperContext dapperContext)
+        {
+            _dp = dapperContext;
+        }
+
+        public async Task<int> batchsizesettings()
+        {
+            using var connection = _dp.GetDbConnection();
+            string sql = @"SELECT BatchSize FROM BoletasSettings";
+            var result = await connection.QueryFirstOrDefaultAsync<int>(sql);
+            return result > 0 ? result : 0;
+        }
+
+        public async Task<List<InitialValues>> GetPendingInvoices(int batchsize)
+        {
+            using var connection = _dp.GetSBOConnection();
+            string sql = @"SELECT TOP @Batch DISTINCT
+                            R1.PickIdNo,
+                            O1.DocEntry,
+                            W1.Folio,
+                            O1.NumAtCard,
+                            W1.Fecha_Boleta,
+                            ISNULL(O1.U_ADN, '') AS FallaNewCenter
+                        FROM
+                            SIG..WEB_FELECT_CAB AS W1 WITH(NOLOCK)
+                        INNER JOIN
+                            SBO_LIPPI..ORDR AS O1 WITH(NOLOCK)
+                            ON (W1.DocEntry - 2000000) = O1.DocEntry
+                        INNER JOIN
+                            SBO_LIPPI..RDR1 AS R1 WITH(NOLOCK)
+                            ON O1.DocEntry = R1.DocEntry
+                        INNER JOIN
+                            SIG..PKGPTLWEB AS P1 WITH(NOLOCK)
+                            ON O1.DocNum = P1.docnum
+                        WHERE
+                            W1.Estado_Sorting = 1
+                            AND W1.Integrado = 0
+                            AND W1.Folio IS NOT NULL
+                            AND W1.Fecha_Boleta IS NOT NULL
+                            AND LEN(W1.Folio) > 5
+                            AND O1.DocStatus = 'O'
+                            AND O1.U_NPOLIZA = 'WEB'
+                            AND O1.DocDate >= (select Convert(date,GETDATE() - 90))
+                            AND O1.NumAtCard = P1.ubicacion COLLATE SQL_Latin1_General_CP850_CI_AS
+                            AND P1.ciclo = 1
+                            AND P1.estado = 0
+                            AND R1.PickIdNo IS NOT NULL AND R1.PickIdNo <> ''
+                            AND (
+                                (O1.CardCode <> 'T104-C')
+                                OR
+                                (O1.CardCode = 'T104-C' AND O1.U_ADN = 'SELLERFALANEW')
+                                OR
+                                (O1.CardCode = '77316189-C')
+                            )
+                        ORDER BY
+                            W1.Fecha_Boleta ASC;";
+            var result = await connection.QueryAsync<InitialValues>(sql, new { Batch = batchsize });
+            return result.Any() ? result.ToList() : new List<InitialValues>();
+        }
+
+        public async Task<bool> ValidatePicking(int picking)
+        {
+            using var connection = _dp.GetSBOConnection();
+            string sql = @"select Status From OPKL WITH(NOLOCK) Where AbsEntry = @Picking";
+            var result = await connection.QueryAsync<string>(sql, new { Picking = picking });
+            return result.Equals("C") ? false : true;
+        }
+        public async Task<bool> ValidationCiclo(int docnum)
+        {
+            using var connection = _dp.GetSigConnection();
+            var queryCiclo = "select COUNT(*) from PKGPTLWEB WITH(NOLOCK) where docnum=@Docnum and Tipo_Pedido='N' and ciclo=0";
+            var queryLog = "select COUNT(*) From LogBoletasWeb where Docnum=@Docnum";
+            var ciclo = await connection.QueryFirstOrDefaultAsync<int>(queryCiclo, new { Docnum = docnum });
+            var log = await connection.QueryFirstOrDefaultAsync<int>(queryLog, new { Docnum = docnum });
+            return ciclo == 0 && log == 0 ? true : false;
+        }
+
+        public async Task<List<InvoicesDTO>> GetInfoInvoices(int docnum, string numatcard)
+        {
+            using var connection = _dp.GetSBOConnection();
+            var sql = """
+        WITH PickPorLinea AS (
+            SELECT 
+                O1.DocEntry,
+                O1.CardCode,
+                O1.CardName,
+                O2.ItemCode AS Codigo,
+                O2.LineNum,
+                O1.DocTotal,
+                R3.EXPNSCODE,
+                R3.grsamount,
+                SUM(CASE 
+                        WHEN ISNULL(P2.RelQtty, 0) <> 0 THEN P2.RelQtty 
+                        ELSE ISNULL(P2.PickQtty, 0)
+                    END) AS Cantidad 
+            FROM SBO_LIPPI..ORDR O1 WITH (NOLOCK) 
+            INNER JOIN SBO_LIPPI..RDR1 O2 WITH (NOLOCK) ON O1.DocEntry = O2.DocEntry 
+            LEFT JOIN SBO_LIPPI..RDR3 R3 WITH (NOLOCK) ON O1.DocEntry = R3.DocEntry 
+            LEFT JOIN SBO_LIPPI..PKL1 P1 WITH (NOLOCK) ON O2.DocEntry = P1.OrderEntry 
+                                                       AND O2.LineNum = P1.OrderLine 
+                                                       AND O2.PickIdNo = P1.AbsEntry 
+            LEFT JOIN SBO_LIPPI..PKL2 P2 WITH (NOLOCK) ON P1.AbsEntry = P2.AbsEntry 
+                                                       AND P1.PickEntry = P2.PickEntry 
+            WHERE O1.DocNum = @DocNum 
+              AND O1.NumAtCard = @NumAtCard 
+              AND O1.DocStatus <> 'C'
+              AND O2.LineStatus = 'O' 
+              AND P1.PickStatus IN ('R', 'Y')
+            GROUP BY 
+                O1.DocEntry,
+                O1.CardCode,
+                O1.CardName,
+                O2.ItemCode,
+                O2.LineNum,
+                O1.DocTotal, -- Corregido: Tenías 'DocTotalt' con una 't' extra al final
+                R3.EXPNSCODE,
+                R3.grsamount
+        )
+        SELECT 
+            L.DocEntry,
+            L.CardCode,
+            L.CardName,
+            L.Codigo,
+            CASE 
+                WHEN L.Codigo = 'CDCHE001' THEN 1 
+                ELSE L.Cantidad 
+            END AS Cantidad,
+            L.LineNum,
+            L.DocTotal,
+            L.EXPNSCODE,
+            L.grsamount 
+        FROM PickPorLinea L 
+        WHERE L.Codigo = 'CDCHE001' 
+           OR (
+                L.Codigo <> 'CDCHE001' 
+                AND L.Cantidad > 0 
+                AND EXISTS (
+                    SELECT 1 
+                    FROM SIG..PKGPTLWEB PK WITH (NOLOCK) 
+                    WHERE PK.docnum = L.DocEntry 
+                      AND PK.codigo = L.Codigo COLLATE Latin1_General_CI_AS 
+                      AND PK.ciclo = '1' 
+                      AND PK.estado = 0
+                )
+             )
+        ORDER BY L.LineNum ASC;
+        """;
+            var result = await connection.QueryAsync<InvoicesDTO>(sql, new { DocNum = docnum, Numatcard = numatcard });
+            return result.Any() ? result.ToList() : new List<InvoicesDTO>();
+        }
+
+        public async Task<List<InvoiceDTODetails>> GetDetailsInvoices(int docnum, string numatcard)
+        {
+            using var connection = _dp.GetSBOConnection();
+            string sql = @"	select O1.DocEntry,CardCode,CardName,P2.BinAbs,O2.ItemCode Codigo,Case when P2.RelQtty <> 0 THEN P2.RelQtty ELSE P2.Pickqtty END as Quantity,
+					O2.LineNum ,O3.RtrictType,O3.RtrictResn,R3.EXPNSCODE, R3.grsamount
+                    From ORDR O1 (NOLOCK)
+                    LEFT Join RDR1 O2 (NOLOCK) On O1.DocEntry=O2.DocEntry 
+                    LEFT Join RDR3 R3 (NOLOCK) On O1.DocEntry=R3.DocEntry 
+                    LEFT Join PKL1 P1 (NOLOCK) On O2.DocEntry=P1.OrderEntry And O2.LineNum=P1.OrderLine And O2.PickIdNo=P1.AbsEntry
+                    LEFT Join PKL2 P2 (NOLOCK) On P1.AbsEntry=P2.AbsEntry And P1.PickEntry=P2.PickEntry
+                    LEFT JOIN OBIN O3 WITH(NOLOCK) On P2.BinAbs = O3.AbsEntry
+                    Where O1.DocNum=@Docnum And O2.LineStatus='O'
+                    and O1.NumAtCard = @Numatcard
+                    ANd O1.DocStatus<>'C' And P1.PickStatus in ('R','Y')
+                    Group By O1.DocEntry,CardCode,CardName,P2.BinAbs,O2.ItemCode,P2.RelQtty,O2.LineNum,P2.RelQtty,P2.Pickqtty,O3.RtrictType,O3.RtrictResn,R3.EXPNSCODE, R3.grsamount
+                    Order By O2.LineNum asc";
+            var result = await connection.QueryAsync<InvoiceDTODetails>(sql, new { Docnum = docnum, Numatcard = numatcard });
+            return result.Any() ? result.ToList() : new List<InvoiceDTODetails>();
+        }
+    }
+}

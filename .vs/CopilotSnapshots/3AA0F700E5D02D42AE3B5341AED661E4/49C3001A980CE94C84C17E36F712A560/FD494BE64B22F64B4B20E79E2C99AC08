@@ -1,0 +1,55 @@
+﻿using Lippi.BoletasWeb.Infraestructure.Contract;
+using Lippi.BoletasWeb.Models;
+using Lippi.BoletasWeb.Services.Contract;
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Lippi.BoletasWeb.Services.Implement
+{
+    public class BoletaServices : IBoletaServices
+    {
+        private IBoletaRequests _boletaRequests;
+        public BoletaServices(IBoletaRequests boletaRequests)
+        {
+            _boletaRequests = boletaRequests;
+
+        }
+
+        public async Task<bool> InvoiceProcess()
+        {   
+            var batchSize = await _boletaRequests.batchsizesettings();
+            if (batchSize <= 0)
+            {
+                return false;
+            }
+
+            var PendingInvoices = await _boletaRequests.GetPendingInvoices(batchSize);
+            ConcurrentBag<Invoices> Invoices = new();
+
+            var parallelOptions = new ParallelOptions { MaxDegreeOfParallelism = 3 };
+            await Parallel.ForEachAsync(PendingInvoices, parallelOptions, async (item, cancellationToken) =>
+            {
+                var validationciclo = await _boletaRequests.ValidationCiclo(item.Docnum.Value);
+                var validationPicking = await _boletaRequests.ValidatePicking(item.Picking.Value);
+                if (!validationciclo || !validationPicking)
+                {
+                    return;
+                }
+                var formattedInvoice = await FormatInvoice(item.Picking.Value, item.Docnum.Value, item.Folio.Value, item.Numatcard, item.Fecha.Value);
+                Invoices.Add(formattedInvoice);
+            });
+
+            return true;
+        }
+
+        public async Task<Invoices> FormatInvoice(int picking, int docnum, int folio, string numatcard, DateTime fecha)
+        {
+
+            return new Invoices();
+        }
+    }
+}

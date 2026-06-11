@@ -1,0 +1,12 @@
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\bin\Debug\net8.0\Lippi.BoletasWeb.Models.deps.json
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\bin\Debug\net8.0\Lippi.BoletasWeb.Models.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\bin\Debug\net8.0\Lippi.BoletasWeb.Models.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.AssemblyInfoInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.AssemblyInfo.cs
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.csproj.CoreCompileInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\refint\Lippi.BoletasWeb.Models.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\ref\Lippi.BoletasWeb.Models.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.Models\obj\Debug\net8.0\Lippi.BoletasWeb.Models.csproj.AssemblyReference.cache

@@ -1,0 +1,11 @@
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\bin\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.deps.json
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\bin\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\bin\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.GeneratedMSBuildEditorConfig.editorconfig
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.AssemblyInfoInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.AssemblyInfo.cs
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.csproj.CoreCompileInputs.cache
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\refint\Lippi.BoletasWeb.CrossCutting.dll
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\Lippi.BoletasWeb.CrossCutting.pdb
+C:\ServiciosSap\Lippi.BoletasWeb\Lippi.BoletasWeb.CrossCutting\obj\Debug\net8.0\ref\Lippi.BoletasWeb.CrossCutting.dll
